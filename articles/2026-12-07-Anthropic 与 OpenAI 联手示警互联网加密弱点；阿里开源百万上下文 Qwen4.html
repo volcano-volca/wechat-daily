@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>Anthropic 与 OpenAI 联手示警互联网加密弱点；阿里开源百万上下文 Qwen4</title>
+</head>
+<body>
+<section style="max-width:100%;margin:0 auto;padding:0;font-family:-apple-system,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif;color:#333;background:#ffffff;">
+
+  <!-- 顶部横幅 -->
+  <section style="background:linear-gradient(135deg,#1a0b2e 0%,#5b2d8e 60%,#1a0b2e 100%);padding:36px 24px;text-align:center;">
+    <p style="margin:0 0 10px 0;font-size:13px;letter-spacing:6px;color:#d0a9ff;">AI 前沿速览</p>
+    <p style="margin:0;font-size:22px;font-weight:700;color:#ffffff;line-height:1.5;">AI 发现了互联网加密的弱点，中国开源模型再进一步</p>
+    <p style="margin:12px 0 0 0;font-size:13px;color:#b9a3d6;">2026 年 12 月 6 日</p>
+  </section>
+
+  <!-- 导语 -->
+  <section style="padding:22px 20px 6px 20px;">
+    <p style="margin:0;font-size:15px;line-height:1.9;color:#555;">
+      过去 24 小时，AI 圈最重磅的消息来自两家死对头：<strong style="color:#1a1a1a;">Anthropic 与 OpenAI 罕见联手发表声明，承认各自在测试未公开模型时发现了互联网加密体系的数学弱点</strong>，并把自家系统向后量子密码迁移的时间表提前到 2027 年上半年。与此同时，<strong style="color:#1a1a1a;">阿里巴巴开源了支持 100 万 Token 上下文的多模态模型 Qwen4-35B-A3B</strong>，个人设备也能跑。下面拆开讲透。
+    </p>
+  </section>
+
+  <!-- 分隔线 -->
+  <section style="padding:14px 20px 0 20px;">
+    <p style="margin:0;border-top:1px solid #eee;"></p>
+  </section>
+
+  <!-- 热点一 -->
+  <section style="padding:20px;">
+    <p style="margin:0 0 6px 0;">
+      <span style="display:inline-block;background:#5b2d8e;color:#ffffff;font-size:13px;font-weight:700;padding:3px 12px;border-radius:20px;">大事件 01</span>
+    </p>
+    <p style="margin:8px 0 14px 0;font-size:20px;font-weight:700;line-height:1.5;color:#111;">
+      Anthropic 与 OpenAI 联手示警：AI 在测试中发现互联网加密的数学弱点
+    </p>
+    <p style="margin:0 0 16px 0;text-align:center;">
+      <img src="01-加密弱点.jpg" style="width:100%;border-radius:8px;" alt="Anthropic" />
+    </p>
+    <p style="margin:0 0 12px 0;font-size:15px;line-height:1.9;color:#444;">
+      12 月 5 日，Anthropic 与 OpenAI 发表联合声明：近几个月，两家公司在测试<strong>未公开的前沿模型</strong>时，<strong>各自独立发现了部分互联网加密体系中的数学弱点</strong>。声明强调，这些弱点存在于底层数学原理之中、一直存在，<strong>不影响美国国家标准与技术研究院（NIST）的新一代后量子密码标准，对公众也不构成直接威胁</strong>。
+    </p>
+    <p style="margin:0 0 12px 0;font-size:15px;line-height:1.9;color:#444;">
+      两家公司表示，发现后第一时间通报了美国政府，并就披露范围和时机与官方密切协商——美国国家安全局（NSA）等机构 12 月 2 日发布、呼吁立即加速向后量子密码迁移的公告，提到的正是这些发现。此后，亚马逊、苹果、Cloudflare、谷歌、Meta、微软、甲骨文等 9 家科技公司也发表联合表态，支持政府加速迁移的指引。
+    </p>
+    <p style="margin:0 0 12px 0;font-size:15px;line-height:1.9;color:#444;">
+      行动上，两家公司把自家系统向后量子密码迁移的时间表从"几年之后"大幅提前到<strong style="color:#5b2d8e;">2027 年上半年</strong>，关键系统会更早完成。同时，两家公司已限制相关发现的知悉范围、收紧了最强模型的访问与安全措施，并且<strong>不公开具体的发现方法与发现时间</strong>，以防被用来开发针对广泛部署的加密体系的攻击手段。
+    </p>
+    <p style="margin:0 0 12px 0;font-size:15px;line-height:1.9;color:#444;">
+      值得留意的一个细节：谷歌早在 11 月 21 日就把 Chrome 配置签名密钥换成了后量子算法 ML-DSA-44 与 ECDSA P-256 的组合，比 NSA 的公开警告早了 11 天。据报道，三家实验室已在 NSA 的要求下暂停了敏感的密码学研究，只保留小团队在与官方密切协调下继续。
+    </p>
+    <!-- 数据速览 -->
+    <section style="background:#f4edfb;border:1px solid #cdb4ef;border-radius:10px;padding:16px 18px;margin:16px 0;">
+      <p style="margin:0 0 10px 0;font-size:14px;font-weight:700;color:#5b2d8e;">📊 要点速览</p>
+      <p style="margin:0 0 6px 0;font-size:14px;line-height:1.8;color:#555;">· 两家公司在测试<strong>未公开模型</strong>时各自独立发现加密数学弱点</p>
+      <p style="margin:0 0 6px 0;font-size:14px;line-height:1.8;color:#555;">· 弱点一直存在，<strong>不影响 NIST 后量子标准</strong>，对公众无直接威胁</p>
+      <p style="margin:0 0 6px 0;font-size:14px;line-height:1.8;color:#555;">· 自家系统向后量子密码迁移提前至 <strong>2027 年上半年</strong>，关键系统更早</p>
+      <p style="margin:0;font-size:14px;line-height:1.8;color:#555;">· 发现方法与时间不公开；9 家科技巨头表态支持政府迁移指引</p>
+    </section>
+    <p style="margin:0;font-size:12px;color:#999;line-height:1.8;">消息来源：Anthropic / OpenAI 联合声明、TechCrunch、NSA 公告（2026-12-02/05）</p>
+  </section>
+
+  <!-- 分隔线 -->
+  <section style="padding:0 20px;">
+    <p style="margin:0;border-top:1px dashed #ddd;"></p>
+  </section>
+
+  <!-- 热点二 -->
+  <section style="padding:20px;">
+    <p style="margin:0 0 6px 0;">
+      <span style="display:inline-block;background:#c0392b;color:#ffffff;font-size:13px;font-weight:700;padding:3px 12px;border-radius:20px;">大事件 02</span>
+    </p>
+    <p style="margin:8px 0 14px 0;font-size:20px;font-weight:700;line-height:1.5;color:#111;">
+      阿里开源 Qwen4-35B-A3B：100 万 Token 上下文，个人设备也能跑
+    </p>
+    <p style="margin:0 0 16px 0;text-align:center;">
+      <img src="02-Qwen4.jpg" style="width:100%;border-radius:8px;" alt="通义千问 Qwen" />
+    </p>
+    <p style="margin:0 0 12px 0;font-size:15px;line-height:1.9;color:#444;">
+      12 月 4 日，阿里巴巴在 Hugging Face 上以 <strong>Apache 2.0 协议</strong>开源了 Qwen4 系列的首个开放权重模型 <strong>Qwen4-35B-A3B</strong>，原生支持文本、图像与视频输入，上下文窗口长达 <strong>1,048,576 个 Token（约 100 万）</strong>，发布首日即获得 transformers、llama.cpp、vLLM、SGLang 等主流推理框架的原生支持。
+    </p>
+    <p style="margin:0 0 12px 0;font-size:15px;line-height:1.9;color:#444;">
+      这款模型采用混合专家（MoE）架构：总参数 350 亿，<strong>每 Token 仅激活约 30 亿参数</strong>，256 个路由专家中每次调用 8 个加 1 个共享专家，并辅以约 200 亿参数的 N-gram 嵌入表；线性注意力与稀疏注意力混合设计让超长上下文的显存开销大幅下降。4-bit 量化后仅需约 21–25GB 显存，<strong style="color:#c0392b;">消费级单卡工作站或 24GB 内存的 Mac 也能跑</strong>，真正把百万上下文带到了个人设备上。
+    </p>
+    <p style="margin:0 0 12px 0;font-size:15px;line-height:1.9;color:#444;">
+      性能方面，据阿里公布的数据，该模型优于自家上一代稠密模型 Qwen3.8-27B，接近更大的 Qwen3.8-Flash-Next，约为其三分之一规模（厂商自测数据，仅供参考）。同日另一条中国模型消息：MiniMax M4 在 Artificial Analysis 综合指数中与 Kimi K3.1 Pro 并列 47 分，并列中国开放模型第一，单次任务成本约 1.74 美元，不到后者的一半。
+    </p>
+    <!-- 数据速览 -->
+    <section style="background:#fdeeee;border:1px solid #f3b8b8;border-radius:10px;padding:16px 18px;margin:16px 0;">
+      <p style="margin:0 0 10px 0;font-size:14px;font-weight:700;color:#a02020;">🚨 要点速览</p>
+      <p style="margin:0 0 6px 0;font-size:14px;line-height:1.8;color:#555;">· 12 月 4 日 Hugging Face 发布，<strong>Apache 2.0 开源</strong>，可商用</p>
+      <p style="margin:0 0 6px 0;font-size:14px;line-height:1.8;color:#555;">· 原生 <strong>约 100 万 Token</strong> 上下文，支持文本、图像、视频输入</p>
+      <p style="margin:0 0 6px 0;font-size:14px;line-height:1.8;color:#555;">· 总参数 350 亿，<strong>每 Token 仅激活约 30 亿</strong>，4-bit 量化约 21–25GB</p>
+      <p style="margin:0;font-size:14px;line-height:1.8;color:#555;">· MiniMax M4 并列中国开放模型第一，单任务成本约 $1.74</p>
+    </section>
+    <p style="margin:0;font-size:12px;color:#999;line-height:1.8;">消息来源：Hugging Face 模型卡、TechNode、AI Weekly、Artificial Analysis（2026-12-04/06）</p>
+  </section>
+
+  <!-- 一句话快讯 -->
+  <section style="padding:0 20px 20px 20px;">
+    <section style="background:#f6f8fb;border-radius:10px;padding:16px 18px;">
+      <p style="margin:0 0 10px 0;font-size:14px;font-weight:700;color:#333;">⚡ 一句话快讯</p>
+      <p style="margin:0 0 8px 0;font-size:14px;line-height:1.8;color:#555;">· 英伟达 12 月 4 日向美国证交会提交延期申报，<strong>时隔 20 年首次推迟提交季报</strong>，披露财务报告内部控制存在重大缺陷，董事会已就高管相关事项展开独立调查。</p>
+      <p style="margin:0 0 8px 0;font-size:14px;line-height:1.8;color:#555;">· YouTube 12 月 4 日宣布，全曲完全由 AI 生成、缺乏人类实质性创作的音乐，将逐步排除在 Music 与 Premium 订阅收益分成之外；人类主导、AI 辅助的作品保留分成资格。</p>
+      <p style="margin:0;font-size:14px;line-height:1.8;color:#555;">· 据《金融时报》报道，OpenAI 已把新一轮融资目标从 300 亿美元下调至 <strong>200 亿美元</strong>，上季度亏损 135 亿美元。</p>
+    </section>
+  </section>
+
+  <!-- 结尾 -->
+  <section style="background:#1a0b2e;padding:22px 20px;text-align:center;">
+    <p style="margin:0 0 8px 0;font-size:14px;font-weight:700;color:#ffffff;">💡 一句话总结</p>
+    <p style="margin:0 0 14px 0;font-size:14px;line-height:1.9;color:#b9a3d6;">
+      AI 正在改写密码学的攻防规则，<br/>开源模型则在把百万上下文装进口袋。
+    </p>
+    <p style="margin:0;font-size:12px;line-height:1.8;color:#7a6396;">本文为公开资讯整理，仅供参考。</p>
+  </section>
+
+</section>
+
+</body>
+</html>
