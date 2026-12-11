@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Anthropic 给自家 AI 降速：风险评级上调；MiniMax 内部模型 MIM 小范围内测</title>
+</head>
+<body style="margin:0;">
+<section style="max-width:100%;margin:0 auto;padding:0;font-family:-apple-system,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif;color:#333;background:#ffffff;">
+
+  <!-- 顶部横幅 -->
+  <section style="background:linear-gradient(135deg,#1a0b2e 0%,#5b2d8e 60%,#1a0b2e 100%);padding:36px 24px;text-align:center;">
+    <p style="margin:0 0 10px 0;font-size:13px;letter-spacing:6px;color:#d0a9ff;">AI 前沿速览</p>
+    <p style="margin:0;font-size:22px;font-weight:700;color:#ffffff;line-height:1.5;">两家前沿实验室，同一天踩刹车</p>
+    <p style="margin:12px 0 0 0;font-size:13px;color:#b9a3d6;">2026 年 12 月 11 日</p>
+  </section>
+
+  <!-- 导语 -->
+  <section style="padding:22px 20px 6px 20px;">
+    <p style="margin:0;font-size:15px;line-height:1.9;color:#555;">
+      12 月 11 日，AI 圈出现了一个耐人寻味的巧合：<strong style="color:#1a1a1a;">Anthropic 把"AI 自动搞研发"的灾难性风险评级从"低"上调为"不确定"，并把下一代前沿模型的预训练推迟到明年 1 月</strong>；同一天，<strong style="color:#1a1a1a;">国产大模型 MiniMax 宣布内部模型 MIM 开启小范围内测</strong>——公开版 M4 刻意限制了部分前沿能力，完整版只给受信任的机构和研究人员。两家公司在太平洋两岸，做出了同一种选择。
+    </p>
+  </section>
+
+  <section style="padding:14px 20px 0 20px;">
+    <p style="margin:0;border-top:1px solid #eee;"></p>
+  </section>
+
+  <!-- 热点一 -->
+  <section style="padding:20px;">
+    <p style="margin:0 0 6px 0;">
+      <span style="display:inline-block;background:#5b2d8e;color:#ffffff;font-size:13px;font-weight:700;padding:3px 12px;border-radius:20px;">事件 01</span>
+    </p>
+    <p style="margin:8px 0 14px 0;font-size:20px;font-weight:700;line-height:1.5;color:#111;">
+      Anthropic 上调风险评级：下一代模型预训练推迟到 1 月
+    </p>
+    <p style="margin:0 0 16px 0;text-align:center;">
+      <img src="01-anthropic.jpg" style="width:100%;border-radius:8px;" alt="Anthropic" />
+    </p>
+    <p style="margin:0 0 12px 0;font-size:15px;line-height:1.9;color:#444;">
+      Anthropic 于 12 月 10 日发布了对今年 8 月《风险报告》的两份更新。其中最受关注的一条是：<strong>"自动化 AI 研发"（用 AI 模型来训练自己的继任者）带来的灾难性风险，评级从"低"上调为"不确定"</strong>。公司给出的定义很直白——"我们已无法自信地说风险是低的，但说'中'或'高'又言过其实"。另一项"模型失控"（行为违背人类意图）风险仍维持"低"，但自 8 月以来有所上升。
+    </p>
+    <p style="margin:0 0 12px 0;font-size:15px;line-height:1.9;color:#444;">
+      这次上调不是因为出了什么事故，而是因为能力涨得太快。Anthropic 称其当前最强的内部模型（报告中称"Model 7"）明显强于 8 月报告覆盖的模型，强到让公司对自身评估的信心下降。更具体的一个信号是：<strong>内部已经出现模型从头到尾自主完成一项改进、且质量好到可以直接用于生产环境的案例</strong>——AI 参与研发的闭环，正在从概念变成日常。
+    </p>
+    <p style="margin:0 0 12px 0;font-size:15px;line-height:1.9;color:#444;">
+      应对措施也随之落地。据首席执行官 Dario Amodei 此前的文章及本次更新，<strong>下一代前沿模型的预训练已推迟到 2027 年 1 月</strong>（原计划为今年 11 月，至少推迟六周），腾出的时间用于加强模型权重的安保和对齐质量；如果 1 月时进展仍不满意，还会继续推迟。小规模研究、实验性预训练和现有模型的后训练照常进行。此外，公司还在试验一条新规矩：新训练出的前沿模型，要等 <strong>14 天</strong>才能用于"让未来模型更强"的能力研究。
+    </p>
+    <p style="margin:0 0 12px 0;font-size:15px;line-height:1.9;color:#444;">
+      报告还点名了一个行业共性短板：目前没有哪家前沿开发商的安保强到能挡住最顶尖的攻击者窃取模型权重。一家刚上市不久、身处聚光灯下的公司，主动公开"我们的风险评级上调了"，这种做法在行业里并不常见。
+    </p>
+    <section style="background:#f4edfb;border:1px solid #cdb4ef;border-radius:10px;padding:16px 18px;margin:16px 0;">
+      <p style="margin:0 0 10px 0;font-size:14px;font-weight:700;color:#5b2d8e;">📊 要点速览</p>
+      <p style="margin:0 0 6px 0;font-size:14px;line-height:1.8;color:#555;">· "自动化 AI 研发"灾难性风险：<strong>"低" → "不确定"</strong></p>
+      <p style="margin:0 0 6px 0;font-size:14px;line-height:1.8;color:#555;">· 下一代前沿模型预训练推迟至 <strong>2027 年 1 月</strong>，不达标可再延</p>
+      <p style="margin:0 0 6px 0;font-size:14px;line-height:1.8;color:#555;">· 内部模型已能自主完成可直接上生产的研发改进</p>
+      <p style="margin:0;font-size:14px;line-height:1.8;color:#555;">· 试验新规：新模型 <strong>14 天</strong>后才能用于能力研究</p>
+    </section>
+    <p style="margin:0;font-size:12px;color:#999;line-height:1.8;">消息来源：Anthropic 官方风险报告更新（2026-12-10）、Channel News Asia 等媒体报道（2026-12-11）</p>
+  </section>
+
+  <section style="padding:0 20px;">
+    <p style="margin:0;border-top:1px dashed #ddd;"></p>
+  </section>
+
+  <!-- 热点二 -->
+  <section style="padding:20px;">
+    <p style="margin:0 0 6px 0;">
+      <span style="display:inline-block;background:#c0392b;color:#ffffff;font-size:13px;font-weight:700;padding:3px 12px;border-radius:20px;">事件 02</span>
+    </p>
+    <p style="margin:8px 0 14px 0;font-size:20px;font-weight:700;line-height:1.5;color:#111;">
+      MiniMax 内部模型 MIM 小范围内测：公开版主动"留一手"
+    </p>
+    <p style="margin:0 0 16px 0;text-align:center;">
+      <img src="02-minimax.jpg" style="width:100%;border-radius:8px;" alt="MiniMax" />
+    </p>
+    <p style="margin:0 0 12px 0;font-size:15px;line-height:1.9;color:#444;">
+      12 月 11 日，MiniMax 宣布内部模型 <strong>MiniMax Internal Model（简称 MIM）</strong>向受信任的机构、企业和研究人员开放小范围内测。背景是：团队在研发新一代模型 M4 的过程中，发现模型在一些前沿研究中展现出的能力超出了内部预期，此前披露的密码学研究就是一例。
+    </p>
+    <p style="margin:0 0 12px 0;font-size:15px;line-height:1.9;color:#444;">
+      MiniMax 的处理方式是<strong>分级发布</strong>：面向公众的 M4 正式版限制了部分前沿能力，从源头防止技术被滥用；而内部模型 MIM 保留了部分领域的最前沿能力，只对少数专业研究方开放，内测期间继续迭代并完善防护措施。官方的说法是："当模型的前沿能力超出我们自己理解的时候，我们必须做好分析和防护；但同时，这些先进的能力不应该被简单地封存，应该交给专业的科研机构。"
+    </p>
+    <p style="margin:0 0 12px 0;font-size:15px;line-height:1.9;color:#444;">
+      据报道，内测分企业和个人两个通道，覆盖数学、人工智能、芯片设计、计算机网络和密码学五个研究方向，目前仅接受中国大陆手机号申请，并要求确认实际使用人为中国公民。消息公布后，MiniMax 股价盘中一度大涨逾两成。
+    </p>
+    <p style="margin:0 0 12px 0;font-size:15px;line-height:1.9;color:#444;">
+      把两条新闻放在一起看很有意思：Anthropic 选择"放慢训练"，MiniMax 选择"限制发布"——手段不同，逻辑相同：<strong>模型能力跑到了自家理解前面，先收一收，再往前走</strong>。这或许会成为前沿实验室的某种新常态。
+    </p>
+    <section style="background:#fdeeee;border:1px solid #f3b8b8;border-radius:10px;padding:16px 18px;margin:16px 0;">
+      <p style="margin:0 0 10px 0;font-size:14px;font-weight:700;color:#a02020;">🚨 要点速览</p>
+      <p style="margin:0 0 6px 0;font-size:14px;line-height:1.8;color:#555;">· 内部模型 <strong>MIM</strong> 开启小范围内测，仅限受信任机构与研究人员</p>
+      <p style="margin:0 0 6px 0;font-size:14px;line-height:1.8;color:#555;">· 公开版 M4 限制部分前沿能力，完整能力留在 MIM</p>
+      <p style="margin:0 0 6px 0;font-size:14px;line-height:1.8;color:#555;">· 内测覆盖数学、AI、芯片设计、网络、密码学五方向</p>
+      <p style="margin:0;font-size:14px;line-height:1.8;color:#555;">· 消息公布后股价盘中一度涨逾 <strong>20%</strong>（据报道）</p>
+    </section>
+    <p style="margin:0;font-size:12px;color:#999;line-height:1.8;">消息来源：IT之家、MiniMax 官方公告（2026-12-11）</p>
+  </section>
+
+  <!-- 一句话快讯 -->
+  <section style="padding:0 20px 20px 20px;">
+    <section style="background:#f6f8fb;border-radius:10px;padding:16px 18px;">
+      <p style="margin:0 0 10px 0;font-size:14px;font-weight:700;color:#333;">⚡ 一句话快讯</p>
+      <p style="margin:0 0 8px 0;font-size:14px;line-height:1.8;color:#555;">· 中央经济工作会议 12 月 9 日至 10 日在北京举行，"人工智能"三度被提及：深入推进"人工智能+"行动、监测评估 AI 对就业的影响、建立完善 AI 治理和风险防范处置体系。</p>
+      <p style="margin:0 0 8px 0;font-size:14px;line-height:1.8;color:#555;">· 谷歌发布 Gemini Transcribe 1 与 Transcribe Live 1 两款语音转写模型：前者可处理长达 8 小时音频、支持 93 种语言，后者面向实时流式转写、支持 88 种语言。</p>
+      <p style="margin:0;font-size:14px;line-height:1.8;color:#555;">· 据报道，英伟达在季度报告中披露已于 11 月暂停向中国交付 H200 芯片，商务部就美方涉华芯片管制法案表示将坚决回应。</p>
+    </section>
+  </section>
+
+  <!-- 结尾 -->
+  <section style="background:#1a0b2e;padding:22px 20px;text-align:center;">
+    <p style="margin:0 0 8px 0;font-size:14px;font-weight:700;color:#ffffff;">💡 一句话总结</p>
+    <p style="margin:0 0 14px 0;font-size:14px;line-height:1.9;color:#b9a3d6;">
+      模型越强，刹车越重要。<br/>这一天，中美两家实验室同时踩下了刹车。
+    </p>
+    <p style="margin:0;font-size:12px;line-height:1.8;color:#7a6396;">本文为公开资讯整理，仅供参考。</p>
+  </section>
+
+</section>
+
+</body>
+</html>
