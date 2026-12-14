@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>DeepSeek 新版 Flash 能操作电脑了；Meta 被曝计划扫 2000 万本书</title>
+</head>
+<body>
+<section style="max-width:100%;margin:0 auto;padding:0;font-family:-apple-system,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif;color:#333;background:#ffffff;">
+
+  <section style="background:linear-gradient(135deg,#1a0b2e 0%,#5b2d8e 60%,#1a0b2e 100%);padding:36px 24px;text-align:center;">
+    <p style="margin:0 0 10px 0;font-size:13px;letter-spacing:6px;color:#d0a9ff;">AI 前沿速览</p>
+    <p style="margin:0;font-size:22px;font-weight:700;color:#ffffff;line-height:1.5;">近两日 AI 大事件，一文看懂</p>
+    <p style="margin:12px 0 0 0;font-size:13px;color:#b9a3d6;">2026 年 12 月 14 日</p>
+  </section>
+
+  <section style="padding:22px 20px 6px 20px;">
+    <p style="margin:0;font-size:15px;line-height:1.9;color:#555;">
+      12 月 14 日，两条消息一热一冷：<strong style="color:#1a1a1a;">DeepSeek 把 Flash 模型悄悄换成了能操作电脑的新版，价格一分没涨</strong>；另一边，<strong style="color:#1a1a1a;">Meta 被曝曾计划买下并扫描多达 2000 万本纸质书来训练 AI</strong>，版权官司把内部文件抖了出来。
+    </p>
+  </section>
+
+  <section style="padding:14px 20px 0 20px;">
+    <p style="margin:0;border-top:1px solid #eee;"></p>
+  </section>
+
+  <section style="padding:20px;">
+    <p style="margin:0 0 6px 0;">
+      <span style="display:inline-block;background:#5b2d8e;color:#ffffff;font-size:13px;font-weight:700;padding:3px 12px;border-radius:20px;">事件 01</span>
+    </p>
+    <p style="margin:8px 0 14px 0;font-size:20px;font-weight:700;line-height:1.5;color:#111;">
+      DeepSeek 新版 Flash 上线：会操作电脑，价格不变
+    </p>
+    <p style="margin:0 0 16px 0;text-align:center;">
+      <img src="01-deepseek-flash.jpg" style="width:100%;border-radius:8px;" alt="DeepSeek" />
+    </p>
+    <p style="margin:0 0 12px 0;font-size:15px;line-height:1.9;color:#444;">
+      12 月 14 日，DeepSeek 官方更新日志宣布，V4.1 Flash 已迭代至 <strong>DeepSeek-V4.1-Flash-1214</strong>，网页端、App 与 API 同步上线。最省事的一点是：<strong>调用方式和价格都不变</strong>，原来调 <strong>deepseek-flash</strong> 的代码不用改一行，就自动用上了新版；旧名称 deepseek-v4-flash 等也会自动路由到新版并按 Flash 价格计费。
+    </p>
+    <p style="margin:0 0 12px 0;font-size:15px;line-height:1.9;color:#444;">
+      这次升级主攻智能体干活的速度和手脚。一是<strong>并行工具调用</strong>：以前模型调一个工具、等结果、再调下一个，大量时间耗在等待上；新版会把互不依赖的读取和检查一次并发发出去，总输出长度和上一版相近，但往返轮次少了，长任务耗时明显缩短。二是<strong>自动操作电脑</strong>：1214 是 DeepSeek 第一个为此专门训练的版本，能读屏幕、在桌面应用里点击输入，还优先在后台操作、尽量不抢用户正在用的前台窗口；官方文档明确说旧版 1017 和 V4-Pro 没做过这方面训练，不建议混用。
+    </p>
+    <p style="margin:0 0 12px 0;font-size:15px;line-height:1.9;color:#444;">
+      成绩单方面要打个折看：Terminal-Bench 4.1 从 39.2 涨到 <strong>61.1</strong>、桌面操作基准 OSWorld V2.1 拿到 <strong>83.3</strong>，都是 DeepSeek 自报数据，尚未经第三方独立复现。另一个值得注意的信号是训练硬件：官方写明新版由<strong>英伟达 GPU 与华为昇腾 950DT 联合训练</strong>——国产模型配国产芯片，第一次在主力模型上明牌。权重已在 Hugging Face 以 MIT 许可证开源，约 510GB，是服务器级体量，普通电脑跑不动。
+    </p>
+    <p style="margin:0 0 12px 0;font-size:15px;line-height:1.9;color:#444;">
+      价格仍是峰谷两档：高峰时段每百万 token 输入 2 元、输出 8 元，空闲时段直接半价，缓存命中低至 0.02 元。对已经在用 deepseek-flash 跑智能体的人来说，这等于免费换了个更能干的引擎，只是行为变了，原来的评测最好重跑一遍再放心。
+    </p>
+    <section style="background:#f4edfb;border:1px solid #cdb4ef;border-radius:10px;padding:16px 18px;margin:16px 0;">
+      <p style="margin:0 0 10px 0;font-size:14px;font-weight:700;color:#5b2d8e;">📊 要点速览</p>
+      <p style="margin:0 0 6px 0;font-size:14px;line-height:1.8;color:#555;">· 12 月 14 日上线，<strong>调用方式与价格不变</strong>，自动切换</p>
+      <p style="margin:0 0 6px 0;font-size:14px;line-height:1.8;color:#555;">· 新增<strong>并行工具调用</strong>与<strong>后台操作电脑</strong>能力</p>
+      <p style="margin:0 0 6px 0;font-size:14px;line-height:1.8;color:#555;">· 自报 Terminal-Bench 4.1 <strong>61.1</strong>（上版 39.2），待独立复现</p>
+      <p style="margin:0;font-size:14px;line-height:1.8;color:#555;">· 英伟达 + <strong>华为昇腾 950DT</strong> 联合训练，MIT 开源</p>
+    </section>
+    <p style="margin:0;font-size:12px;color:#999;line-height:1.8;">消息来源：DeepSeek 官方 API 更新日志与定价页（2026-12-14）</p>
+  </section>
+
+  <section style="padding:0 20px;">
+    <p style="margin:0;border-top:1px dashed #ddd;"></p>
+  </section>
+
+  <section style="padding:20px;">
+    <p style="margin:0 0 6px 0;">
+      <span style="display:inline-block;background:#c0392b;color:#ffffff;font-size:13px;font-weight:700;padding:3px 12px;border-radius:20px;">事件 02</span>
+    </p>
+    <p style="margin:8px 0 14px 0;font-size:20px;font-weight:700;line-height:1.5;color:#111;">
+      Meta 被曝「扫书计划」：目标 2000 万本，拆书脊扫描
+    </p>
+    <p style="margin:0 0 16px 0;text-align:center;">
+      <img src="02-meta-vellum.jpg" style="width:100%;border-radius:8px;" alt="Meta 扫书计划" />
+    </p>
+    <p style="margin:0 0 12px 0;font-size:15px;line-height:1.9;color:#444;">
+      据 Politico 12 月 14 日报道，版权诉讼中最新解封的内部文件显示，Meta 曾秘密推进一个代号 <strong>「Project Vellum」</strong>（意为羊皮纸）的项目：批量购买纸质书，拆掉书脊逐页扫描成电子版，内部计划是在几个月内买下并扫描<strong>多达 2000 万本书</strong>。报道称，这些数据后来被用于训练 Meta 的 Muse Spark 系列模型。
+    </p>
+    <p style="margin:0 0 12px 0;font-size:15px;line-height:1.9;color:#444;">
+      规模有多夸张？内部文件显示，Meta 曾考虑在<strong>一到两周内花 2000 万到 8000 万美元买下 100 万本书</strong>，并与书商及 ARC Document Solutions、Innodata 等扫描服务商合作，还考虑在得克萨斯州建一座大型扫描基地，甚至探讨过与哈佛法学院、美国国会图书馆合作获取图书数据。
+    </p>
+    <p style="margin:0 0 12px 0;font-size:15px;line-height:1.9;color:#444;">
+      这件事现在正躺在法庭上。10 月 19 日，数十位作者在加州联邦法院起诉 Meta，指控其未经许可扫描受版权保护的图书训练模型，并称 Meta 选择买纸质书而不是买训练授权，纯粹因为这样更便宜；原告认为，买下实体书不等于有权复制书中内容。Meta 则援引「合理使用」抗辩，称开源模型正在推动创新，合理使用是构建这类技术的关键法律框架。需要说明的是：<strong>目前只是诉讼指控与文件披露，法院尚未作出认定</strong>，Meta 实际买了多少、扫了多少、项目是否还在运行，报道中均未确认。
+    </p>
+    <p style="margin:0 0 12px 0;font-size:15px;line-height:1.9;color:#444;">
+      这也不是 Meta 独一份：报道提到，Anthropic 的「Project Panama」、苹果的「Project Borders」都被曝做过类似的买书扫描。高质量文本越来越贵、越来越难买，巨头们干脆自己下场扫书——训练数据的版权账，正在成为 AI 行业最难算清的一笔账。
+    </p>
+    <section style="background:#fdeeee;border:1px solid #f3b8b8;border-radius:10px;padding:16px 18px;margin:16px 0;">
+      <p style="margin:0 0 10px 0;font-size:14px;font-weight:700;color:#a02020;">🚨 要点速览</p>
+      <p style="margin:0 0 6px 0;font-size:14px;line-height:1.8;color:#555;">· 内部计划：几个月内买下并扫描<strong>多达 2000 万本书</strong></p>
+      <p style="margin:0 0 6px 0;font-size:14px;line-height:1.8;color:#555;">· 曾考虑 <strong>2000 万–8000 万美元</strong>在一两周内买 100 万本</p>
+      <p style="margin:0 0 6px 0;font-size:14px;line-height:1.8;color:#555;">· 数据据报用于训练 <strong>Muse Spark</strong> 系列模型</p>
+      <p style="margin:0;font-size:14px;line-height:1.8;color:#555;">· 作者已起诉，Meta 以「合理使用」抗辩，<strong>法院尚未认定</strong></p>
+    </section>
+    <p style="margin:0;font-size:12px;color:#999;line-height:1.8;">消息来源：Politico、阿纳多卢通讯社（2026-12-14）</p>
+  </section>
+
+  <section style="padding:0 20px 20px 20px;">
+    <section style="background:#f6f8fb;border-radius:10px;padding:16px 18px;">
+      <p style="margin:0 0 10px 0;font-size:14px;font-weight:700;color:#333;">⚡ 一句话快讯</p>
+      <p style="margin:0 0 8px 0;font-size:14px;line-height:1.8;color:#555;">· 攻击者正利用 Vite 开发服务器漏洞（CVE-2026-140097，CVSS 9.1）植入后门，专偷 Claude Code、Codex 等 AI 编程工具的登录凭据；修复版 11 月 10 日已发布，把 Vite 暴露在网络上的开发者应立即升级（The Hacker News）。</p>
+      <p style="margin:0 0 8px 0;font-size:14px;line-height:1.8;color:#555;">· Anthropic 公布对 180 个国家 <strong>490,074 名</strong> Claude 用户的访谈结果：被问到最希望 Anthropic 改什么，32% 的人选了「把 AI 做得更安全」，27% 选了「更容易用上」；样本为自愿参与的用户，不代表公众（TechCrunch）。</p>
+      <p style="margin:0;font-size:14px;line-height:1.8;color:#555;">· OpenAI 与暴力预防组织 Moonshot 合作，给 ChatGPT 加上分级干预：先警告、再结束对话，反复出现风险信号则暂停账号 24 小时，正在逐步推出（OpenAI）。</p>
+    </section>
+  </section>
+
+  <section style="background:#1a0b2e;padding:22px 20px;text-align:center;">
+    <p style="margin:0 0 8px 0;font-size:14px;font-weight:700;color:#ffffff;">💡 一句话总结</p>
+    <p style="margin:0 0 14px 0;font-size:14px;line-height:1.9;color:#b9a3d6;">
+      模型在学着替人操作电脑，巨头在为训练数据跟作者打官司。<br/>AI 越能干，喂它什么、让它干什么，就越要算清楚。
+    </p>
+    <p style="margin:0;font-size:12px;line-height:1.8;color:#7a6396;">本文为公开资讯整理，仅供参考。</p>
+  </section>
+
+</section>
+
+</body>
+</html>
