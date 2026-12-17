@@ -3,6 +3,7 @@
 微信公众号每日热点图文的 HTML 存档。
 
 ## 文章列表
+- 2026-12-18 [谷歌付 10 亿美元与 FTC 和解创纪录；Anthropic 传筹 170 亿美元买英伟达芯片](./articles/2026-12-18-谷歌付 10 亿美元与 FTC 和解创纪录；Anthropic 传筹 170 亿美元买英伟达芯片.html)
 - 2026-12-17 [美国四州起诉九家 AI 公司；Databricks 融资 40 亿美元估值 2360 亿](./articles/2026-12-17-美国四州起诉九家 AI 公司；Databricks 融资 40 亿美元估值 2360 亿.html)
 - 2026-12-16 [Anthropic 内部智能体是员工的 8 倍；英伟达暂停合规芯片对华出货](./articles/2026-12-16-Anthropic 内部智能体是员工的 8 倍；英伟达暂停合规芯片对华出货.html)
 - 2026-12-15 [DeepSeek 新版 Flash 能操作电脑了；Meta 被曝计划扫 2000 万本书](./articles/2026-12-15-DeepSeek 新版 Flash 能操作电脑了；Meta 被曝计划扫 2000 万本书.html)
@@ -88,6 +89,7 @@
 - 2026-10-03 [Anthropic冲刺2万亿美元IPO；OpenAI遭加州传唤](./articles/2026-10-03-Anthropic冲刺2万亿美元IPO；OpenAI遭加州传唤.html)
 
 ## 打包下载
+- 2026-12-18 [文章+配图压缩包](./packages/2026-12-18-谷歌付 10 亿美元与 FTC 和解创纪录；Anthropic 传筹 170 亿美元买英伟达芯片.zip)
 - 2026-12-17 [文章+配图压缩包](./packages/2026-12-17-美国四州起诉九家 AI 公司；Databricks 融资 40 亿美元估值 2360 亿.zip)
 - 2026-12-16 [文章+配图压缩包](./packages/2026-12-16-Anthropic 内部智能体是员工的 8 倍；英伟达暂停合规芯片对华出货.zip)
 - 2026-12-15 [文章+配图压缩包](./packages/2026-12-15-DeepSeek 新版 Flash 能操作电脑了；Meta 被曝计划扫 2000 万本书.zip)
