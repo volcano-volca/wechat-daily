@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mistral 5 开源叫板 DeepSeek；Anthropic 掏 1 亿美元请科学家验 AI 猜想</title>
+</head>
+<body>
+<section style="max-width:100%;margin:0 auto;padding:0;font-family:-apple-system,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif;color:#333;background:#ffffff;">
+
+  <!-- 顶部横幅 -->
+  <section style="background:linear-gradient(135deg,#1a0b2e 0%,#5b2d8e 60%,#1a0b2e 100%);padding:36px 24px;text-align:center;">
+    <p style="margin:0 0 10px 0;font-size:13px;letter-spacing:6px;color:#d0a9ff;">AI 前沿速览</p>
+    <p style="margin:0;font-size:22px;font-weight:700;color:#ffffff;line-height:1.5;">近两日 AI 大事件，一文看懂</p>
+    <p style="margin:12px 0 0 0;font-size:13px;color:#b9a3d6;">2026 年 12 月 17–18 日</p>
+  </section>
+
+  <!-- 导语 -->
+  <section style="padding:22px 20px 6px 20px;">
+    <p style="margin:0;font-size:15px;line-height:1.9;color:#555;">
+      过去 48 小时，AI 圈一个比模型、一个比科学：<strong style="color:#1a1a1a;">法国 Mistral 联手英伟达开源 Mistral 5，正面叫板 DeepSeek 与 Qwen</strong>；另一边，<strong style="color:#1a1a1a;">Anthropic 公布数百条 Claude 提出的生物学猜想，并掏出最高 1 亿美元请科学家逐条验证</strong>。
+    </p>
+  </section>
+
+  <!-- 分隔线 -->
+  <section style="padding:14px 20px 0 20px;">
+    <p style="margin:0;border-top:1px solid #eee;"></p>
+  </section>
+
+  <!-- 热点一 -->
+  <section style="padding:20px;">
+    <p style="margin:0 0 6px 0;">
+      <span style="display:inline-block;background:#5b2d8e;color:#ffffff;font-size:13px;font-weight:700;padding:3px 12px;border-radius:20px;">事件 01</span>
+    </p>
+    <p style="margin:8px 0 14px 0;font-size:20px;font-weight:700;line-height:1.5;color:#111;">
+      Mistral 5 开源叫板 DeepSeek，英伟达亲自下场联训
+    </p>
+    <p style="margin:0 0 16px 0;text-align:center;">
+      <img src="IMG_MISTRAL" style="width:100%;border-radius:8px;" alt="Mistral AI 首席执行官 Arthur Mensch" />
+    </p>
+    <p style="margin:0 0 12px 0;font-size:15px;line-height:1.9;color:#444;">
+      法国 AI 公司 Mistral 12 月 17 日发布开放权重预览版 <strong>Mistral 5 Nano 与 Flash</strong>，绰号"NemoChonks"：Nano 共 95B 参数、每 token 激活约 7B，单张 H100/H200 就能跑；Flash 共 422B 参数、激活约 24B。两者都支持文本与图像输入、<strong>100 万 token 上下文</strong>，权重已上架 Hugging Face。
+    </p>
+    <p style="margin:0 0 12px 0;font-size:15px;line-height:1.9;color:#444;">
+      这次的看点在队友：两款模型是 Mistral 与<strong>英伟达 Nemotron 团队联合预训练</strong>的产物，后训练由 Mistral 独立完成。性能上，Flash 在 Artificial Analysis 智能指数拿到 <strong style="color:#5b2d8e;">40.4 分</strong>，与 DeepSeek V4.1 Flash 的 40.6 分基本同档；Nano 为 35.6 分。定价也贴着中国厂商打：Flash 输入 0.21 美元、输出 0.60 美元每百万 token，Nano 恰好半价。
+    </p>
+    <p style="margin:0 0 12px 0;font-size:15px;line-height:1.9;color:#444;">
+      不过"开源"要打个折：权重采用修改版 MIT 许可，年营收超过 10 亿美元的公司、以及拿模型对外卖服务的厂商，都需要另签商业协议。加上这还是预览版，Mistral 自己也说后续还会改进——分数和价格都可能再变。
+    </p>
+    <p style="margin:0 0 12px 0;font-size:15px;line-height:1.9;color:#444;">
+      过去一年开源大模型的擂台基本是中国厂商的天下，如今欧洲厂商拉上英伟达一起下场，价格还直接对标——开源这条赛道，开始变成三方混战了。
+    </p>
+    <!-- 数据速览 -->
+    <section style="background:#f4edfb;border:1px solid #cdb4ef;border-radius:10px;padding:16px 18px;margin:16px 0;">
+      <p style="margin:0 0 10px 0;font-size:14px;font-weight:700;color:#5b2d8e;">📊 要点速览</p>
+      <p style="margin:0 0 6px 0;font-size:14px;line-height:1.8;color:#555;">· <strong>Nano 95B/激活 7B</strong> 单卡可跑；<strong>Flash 422B/激活 24B</strong></p>
+      <p style="margin:0 0 6px 0;font-size:14px;line-height:1.8;color:#555;">· 与英伟达 Nemotron 团队<strong>联合预训练</strong>，100 万上下文</p>
+      <p style="margin:0 0 6px 0;font-size:14px;line-height:1.8;color:#555;">· Flash 智能指数 <strong>40.4</strong>，逼近 DeepSeek 的 40.6</p>
+      <p style="margin:0;font-size:14px;line-height:1.8;color:#555;">· 修改版 MIT 许可：大公司与模型服务商需另签协议</p>
+    </section>
+    <p style="margin:0;font-size:12px;color:#999;line-height:1.8;">消息来源：Mistral 官方发布、TechCrunch、Artificial Analysis（2026-12-17/18）</p>
+  </section>
+
+  <!-- 分隔线 -->
+  <section style="padding:0 20px;">
+    <p style="margin:0;border-top:1px dashed #ddd;"></p>
+  </section>
+
+  <!-- 热点二 -->
+  <section style="padding:20px;">
+    <p style="margin:0 0 6px 0;">
+      <span style="display:inline-block;background:#c0392b;color:#ffffff;font-size:13px;font-weight:700;padding:3px 12px;border-radius:20px;">事件 02</span>
+    </p>
+    <p style="margin:8px 0 14px 0;font-size:20px;font-weight:700;line-height:1.5;color:#111;">
+      Anthropic 掏 1 亿美元，请科学家验 Claude 的生物学猜想
+    </p>
+    <p style="margin:0 0 16px 0;text-align:center;">
+      <img src="IMG_ANTHROPIC" style="width:100%;border-radius:8px;" alt="Claude by Anthropic" />
+    </p>
+    <p style="margin:0 0 12px 0;font-size:15px;line-height:1.9;color:#444;">
+      Anthropic 12 月 17 日上线 <strong>Claude Conjectures</strong>：一个公开目录，收录了数百条由 Claude 智能体提出的生物学"猜想"——有原始 DNA 数据和文献支撑、但还没经过实验验证的候选发现，覆盖细菌、病毒、真菌、植物和动物，包括非常规遗传密码、天然基因编辑器、一个被忽视的人脑基因，甚至鲨鱼可能的嗅觉受体。
+    </p>
+    <p style="margin:0 0 12px 0;font-size:15px;line-height:1.9;color:#444;">
+      猜想不算数，验证才算数。Anthropic 拿出<strong style="color:#c0392b;">最高 1 亿美元</strong>资助外部科学家逐条做实验：每个入选项目先给 <strong>12 万美元现金</strong>加 <strong>10 万美元 Claude 额度</strong>，面向学术与非营利机构，2027 年 1 月第一周开始评审。研究者自己设计实验、成果归自己，但要在六个月内公开结果——包括"猜想被推翻"的阴性结果。
+    </p>
+    <p style="margin:0 0 12px 0;font-size:15px;line-height:1.9;color:#444;">
+      Anthropic 自家实验室已先行验证，其中 <strong>4 条猜想拿到初步实验支持</strong>，最抢眼的是一种名为 FRIDGE 的新型 RNA 引导 DNA 切割酶家族。公司也坦承：部分猜想可能最终被证伪，或是已有文献记载过的旧发现。
+    </p>
+    <p style="margin:0 0 12px 0;font-size:15px;line-height:1.9;color:#444;">
+      这是 AI 公司第一次以这种规模"出题又出钱"：模型负责在海量基因数据里找线索，人类科学家负责用实验判真假。AI 做科研到底行不行，这次要拿真金白银和实验室数据说话了。
+    </p>
+    <!-- 数据速览 -->
+    <section style="background:#fdeeee;border:1px solid #f3b8b8;border-radius:10px;padding:16px 18px;margin:16px 0;">
+      <p style="margin:0 0 10px 0;font-size:14px;font-weight:700;color:#a02020;">🧬 要点速览</p>
+      <p style="margin:0 0 6px 0;font-size:14px;line-height:1.8;color:#555;">· 公开目录收录<strong>数百条</strong> Claude 生物学猜想，尚未实验验证</p>
+      <p style="margin:0 0 6px 0;font-size:14px;line-height:1.8;color:#555;">· 最高 <strong>1 亿美元</strong>资助：每项 12 万美元现金 + 10 万额度</p>
+      <p style="margin:0 0 6px 0;font-size:14px;line-height:1.8;color:#555;">· 自家实验室已验证，<strong>4 条</strong>获初步支持（含 FRIDGE 酶家族）</p>
+      <p style="margin:0;font-size:14px;line-height:1.8;color:#555;">· 结果六个月内必须公开，阴性结果也要发</p>
+    </section>
+    <p style="margin:0;font-size:12px;color:#999;line-height:1.8;">消息来源：Anthropic、路透社、Engadget（2026-12-17/18）</p>
+  </section>
+
+  <!-- 一句话快讯 -->
+  <section style="padding:0 20px 20px 20px;">
+    <section style="background:#f6f8fb;border-radius:10px;padding:16px 18px;">
+      <p style="margin:0 0 10px 0;font-size:14px;font-weight:700;color:#333;">⚡ 一句话快讯</p>
+      <p style="margin:0 0 8px 0;font-size:14px;line-height:1.8;color:#555;">· 美国商务部长卢特尼克在参议院作证称，正起草新规要求芯片内置位置验证软件，受限芯片一旦流入中国就<strong>自动"变砖"停机</strong>，规则文本预计一个月内公布（路透社）。</p>
+      <p style="margin:0 0 8px 0;font-size:14px;line-height:1.8;color:#555;">· Meta 发布视频模型 <strong>Muse Video 2</strong> 与图像模型 Muse Image 2：最长 30 秒 720p 带同步声音，视频约 0.08 美元/秒、图片 0.01 美元/张。</p>
+      <p style="margin:0;font-size:14px;line-height:1.8;color:#555;">· 谷歌发布实时语音双模型 Gemini Live 1 与全双工 Gemini Live Duplex 1，后者能同时"听、说、看"，支持 70 多种语言。</p>
+    </section>
+  </section>
+
+  <!-- 结尾 -->
+  <section style="background:#1a0b2e;padding:22px 20px;text-align:center;">
+    <p style="margin:0 0 8px 0;font-size:14px;font-weight:700;color:#ffffff;">💡 一句话总结</p>
+    <p style="margin:0 0 14px 0;font-size:14px;line-height:1.9;color:#b9a3d6;">
+      开源擂台多了欧洲选手，科学擂台多了 AI 出题人。<br/>下一轮比的，是谁的说法能被验证。
+    </p>
+    <p style="margin:0;font-size:12px;line-height:1.8;color:#7a6396;">本文为公开资讯整理，仅供参考。</p>
+  </section>
+
+</section>
+
+</body>
+</html>
