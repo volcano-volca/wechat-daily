@@ -3,6 +3,7 @@
 微信公众号每日热点图文的 HTML 存档。
 
 ## 文章列表
+- 2026-12-20 [谷歌 Gemini Helium 上线输出省四成；ChatGPT 能边看边聊了](./articles/2026-12-20-谷歌 Gemini Helium 上线输出省四成；ChatGPT 能边看边聊了.html)
 - 2026-12-19 [Mistral 5 开源叫板 DeepSeek；Anthropic 掏 1 亿美元请科学家验 AI 猜想](./articles/2026-12-19-Mistral 5 开源叫板 DeepSeek；Anthropic 掏 1 亿美元请科学家验 AI 猜想.html)
 - 2026-12-18 [谷歌付 10 亿美元与 FTC 和解创纪录；Anthropic 传筹 170 亿美元买英伟达芯片](./articles/2026-12-18-谷歌付 10 亿美元与 FTC 和解创纪录；Anthropic 传筹 170 亿美元买英伟达芯片.html)
 - 2026-12-17 [美国四州起诉九家 AI 公司；Databricks 融资 40 亿美元估值 2360 亿](./articles/2026-12-17-美国四州起诉九家 AI 公司；Databricks 融资 40 亿美元估值 2360 亿.html)
@@ -90,6 +91,7 @@
 - 2026-10-03 [Anthropic冲刺2万亿美元IPO；OpenAI遭加州传唤](./articles/2026-10-03-Anthropic冲刺2万亿美元IPO；OpenAI遭加州传唤.html)
 
 ## 打包下载
+- 2026-12-20 [文章+配图压缩包](./packages/2026-12-20-谷歌 Gemini Helium 上线输出省四成；ChatGPT 能边看边聊了.zip)
 - 2026-12-19 [文章+配图压缩包](./packages/2026-12-19-Mistral 5 开源叫板 DeepSeek；Anthropic 掏 1 亿美元请科学家验 AI 猜想.zip)
 - 2026-12-18 [文章+配图压缩包](./packages/2026-12-18-谷歌付 10 亿美元与 FTC 和解创纪录；Anthropic 传筹 170 亿美元买英伟达芯片.zip)
 - 2026-12-17 [文章+配图压缩包](./packages/2026-12-17-美国四州起诉九家 AI 公司；Databricks 融资 40 亿美元估值 2360 亿.zip)
