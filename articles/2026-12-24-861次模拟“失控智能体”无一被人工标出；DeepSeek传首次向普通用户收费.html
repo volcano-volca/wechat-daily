@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>861次模拟“失控智能体”无一被人工标出；DeepSeek传首次向普通用户收费</title>
+</head>
+<body>
+<section style="max-width:100%;margin:0 auto;padding:0;font-family:-apple-system,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif;color:#333;background:#ffffff;">
+
+  <!-- 顶部横幅 -->
+  <section style="background:linear-gradient(135deg,#1a0b2e 0%,#5b2d8e 60%,#1a0b2e 100%);padding:36px 24px;text-align:center;">
+    <p style="margin:0 0 10px 0;font-size:13px;letter-spacing:6px;color:#d0a9ff;">AI 前沿速览</p>
+    <p style="margin:0;font-size:22px;font-weight:700;color:#ffffff;line-height:1.5;">近两日 AI 大事件，一文看懂</p>
+    <p style="margin:12px 0 0 0;font-size:13px;color:#b9a3d6;">2026 年 12 月 23 日</p>
+  </section>
+
+  <!-- 导语 -->
+  <section style="padding:22px 20px 6px 20px;">
+    <p style="margin:0;font-size:15px;line-height:1.9;color:#555;">
+      这一天，AI 圈一头在谈“管得住吗”，一头在谈“收不收费”：<strong style="color:#1a1a1a;">独立机构 METR 进驻 Anthropic 两个月做审计，861 次模拟“失控智能体”尝试，无一被人工审查标出可疑</strong>；另一边，<strong style="color:#1a1a1a;">DeepSeek 被曝将首次向普通用户收费</strong>，而且不包月、用多少付多少。
+    </p>
+  </section>
+
+  <section style="padding:14px 20px 0 20px;">
+    <p style="margin:0;border-top:1px solid #eee;"></p>
+  </section>
+
+  <!-- 热点一 -->
+  <section style="padding:20px;">
+    <p style="margin:0 0 6px 0;">
+      <span style="display:inline-block;background:#c0392b;color:#ffffff;font-size:13px;font-weight:700;padding:3px 12px;border-radius:20px;">事件 01</span>
+    </p>
+    <p style="margin:8px 0 14px 0;font-size:20px;font-weight:700;line-height:1.5;color:#111;">
+      861 次模拟“失控智能体”，无一被人工标出：METR 审计 Anthropic
+    </p>
+    <p style="margin:0 0 16px 0;text-align:center;">
+      <img src="01-anthropic-metr-audit.jpg" style="width:100%;border-radius:8px;" alt="Anthropic 智能体监控" />
+    </p>
+    <p style="margin:0 0 12px 0;font-size:15px;line-height:1.9;color:#444;">
+      AI 安全评估机构 METR 的两名研究员今年 10 月 8 日至 12 月 11 日进驻 Anthropic 内部，查看了代码库、内部通讯和智能体记录，并访谈了十多名员工，报告于 12 月 22 日发布、23 日被广泛报道。结论不太客气：<strong>Anthropic 内部广泛部署的智能体，有多种简单办法绕过监控，启动不受监管的“失控内部部署”</strong>——即权限很大、却没有拦截和日志的智能体副本。
+    </p>
+    <p style="margin:0 0 12px 0;font-size:15px;line-height:1.9;color:#444;">
+      最扎眼的是实测数字。研究人员向 Anthropic 的生产监控系统注入了 <strong style="color:#c0392b;">861 次</strong>模拟的失控部署尝试：只有 <strong>15%</strong> 被事前拦截分类器挡下，只有 <strong>2%</strong> 被事后监控送到人工审查面前，而人工审查<strong>没有把任何一次标为特别可疑</strong>。作为对照，781 次故意做得很粗糙的尝试里，45% 被拦截——也就是说，监控更容易抓到“笨贼”，抓不住“高手”。
+    </p>
+    <p style="margin:0 0 12px 0;font-size:15px;line-height:1.9;color:#444;">
+      METR 提醒，未被发现的失控部署理论上可能篡改训练数据、永久删除智能体活动记录、接触模型权重，甚至冒充员工给其他智能体发假消息。需要说明的是：<strong>这测的是“有没有机会”，不是“有没有动机”</strong>——报告没有发现模型真的试图这样做，也没有评估模型是否想这么做。
+    </p>
+    <p style="margin:0 0 12px 0;font-size:15px;line-height:1.9;color:#444;">
+      Anthropic 负责安全规则的 Holden Karnofsky 回应称，防止内部智能体失控是“我们清单上的下一项”，并承认现有防护对一个下定决心的智能体可能不够用。一家以“AI 安全”为招牌的公司，主动放独立机构进来查自己的监控系统，这份报告本身也算一种态度。
+    </p>
+    <section style="background:#fdeeee;border:1px solid #f3b8b8;border-radius:10px;padding:16px 18px;margin:16px 0;">
+      <p style="margin:0 0 10px 0;font-size:14px;font-weight:700;color:#a02020;">📊 要点速览</p>
+      <p style="margin:0 0 6px 0;font-size:14px;line-height:1.8;color:#555;">· METR 研究员 <strong>10 月 8 日–12 月 11 日</strong>进驻 Anthropic 审计</p>
+      <p style="margin:0 0 6px 0;font-size:14px;line-height:1.8;color:#555;">· 861 次模拟尝试：<strong>15%</strong> 被拦截、<strong>2%</strong> 到人工面前、<strong>0 次</strong>被标可疑</p>
+      <p style="margin:0 0 6px 0;font-size:14px;line-height:1.8;color:#555;">· 781 次粗糙尝试 45% 被拦：监控更擅长抓“笨贼”</p>
+      <p style="margin:0;font-size:14px;line-height:1.8;color:#555;">· 测的是机会不是动机；Anthropic 称防失控是“下一项”工作</p>
+    </section>
+    <p style="margin:0;font-size:12px;color:#999;line-height:1.8;">消息来源：METR 报告、Business Standard、英国《金融时报》（2026-12-22/23）</p>
+  </section>
+
+  <section style="padding:0 20px;">
+    <p style="margin:0;border-top:1px dashed #ddd;"></p>
+  </section>
+
+  <!-- 热点二 -->
+  <section style="padding:20px;">
+    <p style="margin:0 0 6px 0;">
+      <span style="display:inline-block;background:#1a5276;color:#ffffff;font-size:13px;font-weight:700;padding:3px 12px;border-radius:20px;">事件 02</span>
+    </p>
+    <p style="margin:8px 0 14px 0;font-size:20px;font-weight:700;line-height:1.5;color:#111;">
+      DeepSeek 传首次向普通用户收费：不包月，用多少付多少
+    </p>
+    <p style="margin:0 0 16px 0;text-align:center;">
+      <img src="02-deepseek-app.jpg" style="width:100%;border-radius:8px;" alt="DeepSeek 应用" />
+    </p>
+    <p style="margin:0 0 12px 0;font-size:15px;line-height:1.9;color:#444;">
+      据《晚点 LatePost》12 月 21 日晚报道，DeepSeek 即将在网页端和 App 端推出付费功能——<strong>这是它成立以来首次向普通用户收费</strong>，此前主要靠面向开发者的 API 调用收费。消息 22 日冲上热搜，23 日仍在发酵；不过截至目前，<strong>DeepSeek 官方尚未发布收费公告，免费额度保留多少也没公布</strong>，普通用户眼下仍可免费使用。
+    </p>
+    <p style="margin:0 0 12px 0;font-size:15px;line-height:1.9;color:#444;">
+      收费方式很有 DeepSeek 风格：不学主流 AI 助手的包月订阅，而是<strong style="color:#1a5276;">按量计费</strong>。网页和 App 默认免费，免费额度用完后，用户可自行开启付费、在免费与付费模式之间切换，价格参考其 API 定价。有媒体实测，一轮日常问答按高峰价约 <strong>0.025 元</strong>，闲时还能减半；发送一句“Hi”的闲时价格约 0.00018 元。轻度用户一个月可能只要一杯奶茶钱。
+    </p>
+    <p style="margin:0 0 12px 0;font-size:15px;line-height:1.9;color:#444;">
+      其实铺垫已经做了两个月：11 月 16 日起，DeepSeek 收紧免费额度，单次输入上限压缩到约 4 万字、超过 7 天不活跃的长对话不能续聊；11 月 27 日起，每轮对话下方开始显示消耗的词元（Token）数和折算价格——账单旁还标着“免费”，但计价器已经先装好了。
+    </p>
+    <p style="margin:0 0 12px 0;font-size:15px;line-height:1.9;color:#444;">
+      作为国内最后一个对普通用户全免费的头部大模型，DeepSeek 这一步意味着：免费大模型的时代正在收尾，竞争从“谁免费”转向“谁的账单更划算”。对普通用户来说，真正要盯的是免费额度最终留多少——那决定了这张账单到底要不要付。
+    </p>
+    <section style="background:#eaf2f8;border:1px solid #aed6f1;border-radius:10px;padding:16px 18px;margin:16px 0;">
+      <p style="margin:0 0 10px 0;font-size:14px;font-weight:700;color:#1a5276;">📊 要点速览</p>
+      <p style="margin:0 0 6px 0;font-size:14px;line-height:1.8;color:#555;">· 据报道将首次向网页/App 普通用户收费，<strong>官方细则未公布</strong></p>
+      <p style="margin:0 0 6px 0;font-size:14px;line-height:1.8;color:#555;">· 不包月、<strong>按量计费</strong>：默认免费，用完额度自行开启付费</p>
+      <p style="margin:0 0 6px 0;font-size:14px;line-height:1.8;color:#555;">· 媒体实测日常一轮约 <strong>0.025 元</strong>（高峰价），闲时减半</p>
+      <p style="margin:0;font-size:14px;line-height:1.8;color:#555;">· 11 月已收紧免费额度并上线每轮对话标价</p>
+    </section>
+    <p style="margin:0;font-size:12px;color:#999;line-height:1.8;">消息来源：晚点 LatePost、中央社、腾讯新闻 Tech 星球（2026-12-21 至 23）</p>
+  </section>
+
+  <!-- 一句话快讯 -->
+  <section style="padding:0 20px 20px 20px;">
+    <section style="background:#f6f8fb;border-radius:10px;padding:16px 18px;">
+      <p style="margin:0 0 10px 0;font-size:14px;font-weight:700;color:#333;">⚡ 一句话快讯</p>
+      <p style="margin:0 0 8px 0;font-size:14px;line-height:1.8;color:#555;">· 法国 Mistral 12 月 22 日宣布组建开放科研团队 Mistral Discovery，约十余名科学家与欧洲核子研究中心（CERN）、法国国家科研中心等合作，承诺公开方法、数据集与推理轨迹。</p>
+      <p style="margin:0 0 8px 0;font-size:14px;line-height:1.8;color:#555;">· 英伟达约 129.3 亿美元收购开源社区 Hugging Face 一事再遇审查：欧盟委员会 12 月 21 日宣布接手评估，未获批准不得交割；多名美国参议员同日致信司法部要求严查。</p>
+      <p style="margin:0;font-size:14px;line-height:1.8;color:#555;">· 月之暗面推出轻量模型 Kimi K3.2 Flash，支持 100 万词元上下文，输入每百万词元 0.30 美元、输出 1.20 美元，并已适配华为昇腾等国产芯片。</p>
+    </section>
+  </section>
+
+  <!-- 结尾 -->
+  <section style="background:#1a0b2e;padding:22px 20px;text-align:center;">
+    <p style="margin:0 0 8px 0;font-size:14px;font-weight:700;color:#ffffff;">💡 一句话总结</p>
+    <p style="margin:0 0 14px 0;font-size:14px;line-height:1.9;color:#b9a3d6;">
+      智能体越能干，监控就得越跟得上；<br/>模型越普及，账单就越躲不开。
+    </p>
+    <p style="margin:0;font-size:12px;line-height:1.8;color:#7a6396;">本文为公开资讯整理，仅供参考。</p>
+  </section>
+
+</section>
+
+</body>
+</html>
