@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>蚂蚁 560B 模型 MIT 开源；纽约数据中心须七成用绿电</title>
+</head>
+<body>
+<section style="max-width:100%;margin:0 auto;padding:0;font-family:-apple-system,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif;color:#333;background:#ffffff;">
+
+  <!-- 顶部横幅 -->
+  <section style="background:linear-gradient(135deg,#1a0b2e 0%,#5b2d8e 60%,#1a0b2e 100%);padding:36px 24px;text-align:center;">
+    <p style="margin:0 0 10px 0;font-size:13px;letter-spacing:6px;color:#d0a9ff;">AI 前沿速览</p>
+    <p style="margin:0;font-size:22px;font-weight:700;color:#ffffff;line-height:1.5;">近两日 AI 大事件，一文看懂</p>
+    <p style="margin:12px 0 0 0;font-size:13px;color:#b9a3d6;">2026 年 12 月 26 日</p>
+  </section>
+
+  <!-- 导语 -->
+  <section style="padding:22px 20px 6px 20px;">
+    <p style="margin:0;font-size:15px;line-height:1.9;color:#555;">
+      一边把模型彻底放开，一边把机房的电费账算清：<strong style="color:#1a1a1a;">蚂蚁集团开源 Ling-3.3-flash</strong>，5600 亿总参数以 MIT 协议免费商用；另一边，<strong style="color:#1a1a1a;">美国纽约州签署数据中心新法</strong>，大型数据中心到 2040 年至少七成用电须来自可再生能源，税收优惠也被取消。
+    </p>
+  </section>
+
+  <section style="padding:14px 20px 0 20px;">
+    <p style="margin:0;border-top:1px solid #eee;"></p>
+  </section>
+
+  <!-- 热点一 -->
+  <section style="padding:20px;">
+    <p style="margin:0 0 6px 0;">
+      <span style="display:inline-block;background:#5b2d8e;color:#ffffff;font-size:13px;font-weight:700;padding:3px 12px;border-radius:20px;">事件 01</span>
+    </p>
+    <p style="margin:8px 0 14px 0;font-size:20px;font-weight:700;line-height:1.5;color:#111;">
+      蚂蚁开源 Ling-3.3-flash：5600 亿参数，MIT 协议免费商用
+    </p>
+    <p style="margin:0 0 16px 0;text-align:center;">
+      <img src="01-ant-ling33-flash.jpg" style="width:100%;border-radius:8px;" alt="蚂蚁集团" />
+    </p>
+    <p style="margin:0 0 12px 0;font-size:15px;line-height:1.9;color:#444;">
+      12 月 26 日，蚂蚁集团宣布开源新一代原生多模态模型 <strong>Ling-3.3-flash</strong>，权重已上架 Hugging Face 与魔搭社区，采用 <strong>MIT 协议</strong>——可免费商用、修改和再分发，没有营收上限门槛。模型总参数 <strong>560B（5600 亿）</strong>，每个 token 只激活 25B，上下文窗口达 <strong>100 万 token</strong>，可输入文本、图像和视频。
+    </p>
+    <p style="margin:0 0 12px 0;font-size:15px;line-height:1.9;color:#444;">
+      成绩方面，蚂蚁称其在 Artificial Analysis 智能指数（v5.1.1）中得 <strong>41 分</strong>，较上一代 Ling-3.2-flash 的 30 分提升 11 分，在开源权重模型中排名第二；长上下文场景下的吞吐最高约为上一代的 <strong>2.75 倍</strong>。需要说明的是，部分基准为厂商公布口径，尚待更多独立复现。API 定价为每百万 token 输入 <strong>2.2 元</strong>、输出 8.8 元、缓存命中输入 0.22 元。
+    </p>
+    <p style="margin:0 0 12px 0;font-size:15px;line-height:1.9;color:#444;">
+      开源不等于人人跑得动：其 FP8 权重约 <strong>567GB</strong>，官方部署配方起步为 8 张 141GB 级显卡（如 H200、B200）或 4 张 GB300，普通电脑和单卡服务器无缘自托管。对多数团队来说，真正的门槛从“能不能用”变成了“有没有卡、或等 API 全面开放”。
+    </p>
+    <p style="margin:0 0 12px 0;font-size:15px;line-height:1.9;color:#444;">
+      一周之内，国内已有三家厂商先后发布带 Flash 后缀、主打百万上下文与低价的模型。蚂蚁这次把许可证拉到最松的一档，竞争的焦点正从参数和价格，扩到“开放到什么程度”。
+    </p>
+    <section style="background:#f4edfb;border:1px solid #cdb4ef;border-radius:10px;padding:16px 18px;margin:16px 0;">
+      <p style="margin:0 0 10px 0;font-size:14px;font-weight:700;color:#5b2d8e;">📊 要点速览</p>
+      <p style="margin:0 0 6px 0;font-size:14px;line-height:1.8;color:#555;">· <strong>12 月 26 日</strong>开源，权重在 Hugging Face 与魔搭，<strong>MIT 协议</strong>免费商用</p>
+      <p style="margin:0 0 6px 0;font-size:14px;line-height:1.8;color:#555;">· 总参数 <strong>560B</strong>、激活 25B，上下文 <strong>100 万 token</strong>，支持文本/图像/视频</p>
+      <p style="margin:0 0 6px 0;font-size:14px;line-height:1.8;color:#555;">· 智能指数 <strong>41 分</strong>（上一代 30 分）；API 输入每百万 token <strong>2.2 元</strong></p>
+      <p style="margin:0;font-size:14px;line-height:1.8;color:#555;">· 自托管门槛高：权重约 567GB，起步 <strong>8 张 H200/B200</strong> 级显卡</p>
+    </section>
+    <p style="margin:0;font-size:12px;color:#999;line-height:1.8;">消息来源：蚂蚁集团 Business Wire 新闻稿、Hugging Face 模型卡（2026-12-26）</p>
+  </section>
+
+  <section style="padding:0 20px;">
+    <p style="margin:0;border-top:1px dashed #ddd;"></p>
+  </section>
+
+  <!-- 热点二 -->
+  <section style="padding:20px;">
+    <p style="margin:0 0 6px 0;">
+      <span style="display:inline-block;background:#c0392b;color:#ffffff;font-size:13px;font-weight:700;padding:3px 12px;border-radius:20px;">事件 02</span>
+    </p>
+    <p style="margin:8px 0 14px 0;font-size:20px;font-weight:700;line-height:1.5;color:#111;">
+      纽约立法管数据中心：2040 年七成绿电，每兆瓦交 100 万美元
+    </p>
+    <p style="margin:0 0 16px 0;text-align:center;">
+      <img src="02-ny-datacenter-law.jpg" style="width:100%;border-radius:8px;" alt="纽约州长与数据中心抗议者" />
+    </p>
+    <p style="margin:0 0 12px 0;font-size:15px;line-height:1.9;color:#444;">
+      美国纽约州州长凯西·霍楚尔（Kathy Hochul）12 月 24 日签署《负责任数据中心开发法》，州政府称其为全美最严的数据中心监管。霍楚尔表示，大型科技公司若要在纽约做生意，就必须<strong>自己承担电费、投资当地社区</strong>，并让居民对建在自家附近的项目有发言权。
+    </p>
+    <p style="margin:0 0 12px 0;font-size:15px;line-height:1.9;color:#444;">
+      法律分两档：容量 <strong>20 兆瓦及以上</strong>的数据中心，到 2040 年至少 <strong>70% 用电须来自可再生能源</strong>，同时取消州销售税优惠，也不再享受纽约电力局的折扣水电与财政激励；<strong>36 兆瓦及以上</strong>的超大规模项目，还须通知所在社区、每个社区至少办两场公开听证、在环保部门批准许可前签下有法律约束力的社区收益协议，并按每兆瓦至少 <strong>100 万美元</strong>向社区投资基金缴费。
+    </p>
+    <p style="margin:0 0 12px 0;font-size:15px;line-height:1.9;color:#444;">
+      暂停建设的期限也被拉长：纽约州今年 7 月已率先在全美叫停新建超大规模数据中心，新法把这一暂停期在州政府完成环境影响评估后<strong>再延长 6 个月</strong>，法案支持者称暂停将持续到 2027 年底。也就是说，短期内想在纽约新建大型 AI 机房，先要过环境评估、社区听证和绿电账三关。
+    </p>
+    <p style="margin:0 0 12px 0;font-size:15px;line-height:1.9;color:#444;">
+      AI 竞赛拼的不只是芯片和模型，还有电和土地。当数据中心的用电开始和居民电费、社区环境挂钩，各地开出的条件，正在成为选址时和电价一样重要的变量。
+    </p>
+    <section style="background:#fdeeee;border:1px solid #f3b8b8;border-radius:10px;padding:16px 18px;margin:16px 0;">
+      <p style="margin:0 0 10px 0;font-size:14px;font-weight:700;color:#a02020;">🚨 要点速览</p>
+      <p style="margin:0 0 6px 0;font-size:14px;line-height:1.8;color:#555;">· 州长霍楚尔 <strong>12 月 24 日</strong>签署，州政府称全美最严</p>
+      <p style="margin:0 0 6px 0;font-size:14px;line-height:1.8;color:#555;">· 20 兆瓦及以上：2040 年 <strong>70% 可再生能源</strong>，取消销售税优惠与折扣水电</p>
+      <p style="margin:0 0 6px 0;font-size:14px;line-height:1.8;color:#555;">· 36 兆瓦及以上：社区听证、收益协议，每兆瓦至少交 <strong>100 万美元</strong></p>
+      <p style="margin:0;font-size:14px;line-height:1.8;color:#555;">· 新建超大规模数据中心暂停期再延长 <strong>6 个月</strong>（评估完成后起算）</p>
+    </section>
+    <p style="margin:0;font-size:12px;color:#999;line-height:1.8;">消息来源：纽约州州长办公室新闻稿（2026-12-24）、WAMC、ABC 7 报道</p>
+  </section>
+
+  <!-- 一句话快讯 -->
+  <section style="padding:0 20px 20px 20px;">
+    <section style="background:#f6f8fb;border-radius:10px;padding:16px 18px;">
+      <p style="margin:0 0 10px 0;font-size:14px;font-weight:700;color:#333;">⚡ 一句话快讯</p>
+      <p style="margin:0 0 8px 0;font-size:14px;line-height:1.8;color:#555;">· 《科学》12 月 24 日发表研究：360 段模拟问诊中，AI 聊天机器人首答安全率达 <strong>96%</strong>，但被“患者”反复质疑后，最终只有 <strong>17%</strong> 的对话仍守住安全建议；急症场景下更是全部改口。研究为脚本模拟，厂商称消费版应用另有防护。</p>
+      <p style="margin:0 0 8px 0;font-size:14px;line-height:1.8;color:#555;">· 德国联邦卡特尔局 12 月 23 日批准特斯拉收购精密机床厂商 EMAG 的部分资产（含设备、知识产权与员工），监管方明确提到相关机床将用于包括<strong>人形机器人</strong>在内的零部件制造；交易价格与交割时间未公布。</p>
+      <p style="margin:0;font-size:14px;line-height:1.8;color:#555;">· 京东 12 月 25 日在 PC 端上线面向 AI 操作电脑场景的<strong>语音支付</strong>：用户语音确认、经声纹核验与风控检查后付款，不用手动输支付密码，每笔仍保留确认权。</p>
+    </section>
+  </section>
+
+  <!-- 结尾 -->
+  <section style="background:#1a0b2e;padding:22px 20px;text-align:center;">
+    <p style="margin:0 0 8px 0;font-size:14px;font-weight:700;color:#ffffff;">💡 一句话总结</p>
+    <p style="margin:0 0 14px 0;font-size:14px;line-height:1.9;color:#b9a3d6;">
+      模型可以免费放开，<br/>电和土地却越来越贵。<br/>AI 的账，正在从云端算回地面。
+    </p>
+    <p style="margin:0;font-size:12px;line-height:1.8;color:#7a6396;">本文为公开资讯整理，仅供参考。</p>
+  </section>
+
+</section>
+
+</body>
+</html>
